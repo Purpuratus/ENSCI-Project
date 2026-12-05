@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rain Day Rules: Keep NYC's Sewers from Overflowing</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A public service announcement for people in flood-prone NYC neighborhoods about sewer overflows, rain gardens, and what you can do on rainy days.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌧️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Serif+4:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Page sections">
+<a href="#why">Background</a><a href="#problem">The problem</a><a href="#how">How it works</a><a href="#fix">The fix</a><a href="#do">What you can do</a><a href="#limits">What we don't know</a><a href="#faq">FAQ</a><a href="#refs">References</a><a href="#video">Video</a>
+</nav>
+
+<header>
+<div class="wrap">
+<p class="sub">A public service announcement for New York City</p>
+<h1>When it pours, your sink can pollute a river.</h1>
+<p>In much of NYC, rainwater and the water from your sink, shower, and washer share one set of pipes. In a big storm, those pipes fill up. This site explains what happens, what the city is building to fix it, and the small things you can do today.</p>
+<p><span class="tag">Audience: residents, renters, and homeowners in flood-prone NYC neighborhoods</span><span class="tag">Topic: green infrastructure and flood protection</span></p>
+</div>
+</header>
+
+<main class="wrap">
+
+<section id="why">
+<h2>A rainy night in Queens</h2>
+<p>It's 9 p.m. and the rain is pounding the windows. You start a load of laundry, run the dishwasher, and hop in the shower. Nothing seems wrong. But under the street, the sewer pipe is already full of rainwater, and your wastewater is about to join it.</p>
+<figure class="ph"><img src="assets/images/flooded-street.jpg" alt="People with umbrellas wait out a heavy downpour on a busy city street" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="slot"><b>Photo goes here</b><span>Save as assets/images/flooded-street.jpg</span></div><figcaption>Heavy rain on a busy city street. Image source: [add credit].</figcaption></figure>
+<p>This site is for people who live where water collects when it rains. You'll see what happens to rain in NYC, what the city is building to fix it, and three small things you can do the next time it pours.</p>
+</section>
+
+<section id="problem">
+<h2>The problem: our pipes get overwhelmed</h2>
+<p>New York City is covered in concrete and asphalt. Rain can't soak into the ground, so it runs into street drains. Most of the city's sewer system is "combined," which means one pipe carries both household wastewater and rainwater (NYC DEP, n.d.-a).</p>
+<p>During heavy rain or snow, that pipe can get more water than the treatment plants can handle. When that happens, a mix of extra rainwater and untreated wastewater can flow straight into the city's waterways. This is called a <b>combined sewer overflow (CSO)</b> (NYC DEP, n.d.-a).</p>
+<figure class="ph"><img src="assets/images/storm-drain.jpg" alt="Fallen leaves piled on a street storm drain, with the message: Help prevent street flooding. Clear leaves from catch basins." loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="slot"><b>Photo goes here</b><span>Save as assets/images/storm-drain.jpg</span></div><figcaption>Leaves piled on a catch basin can block water from draining. Image source: [add credit].</figcaption></figure>
+<div class="grid">
+<div class="card"><div class="num">1 pipe</div><p>carries both rain and household wastewater in a combined sewer (NYC DEP, n.d.-a).</p></div>
+<div class="card"><div class="num">150,000</div><p>catch basins (street drains) are cleaned and maintained by the city (NYC DEP, n.d.-a).</p></div>
+<div class="card"><div class="num">1.67 billion</div><p>gallons of CSO per year that the city aims to remove with green infrastructure by 2030. That is about 6% to 7% of today's overflow (Nemo, 2022).</p></div>
+</div>
+<p>Why does this matter to you? Overflows hurt water quality and the places people use for fun, like beaches and kayaking spots (NYC DEP, n.d.-a). Heavy rain can also cause flooding and sewer backups in homes and streets (NYC DEP, n.d.-a).</p>
+</section>
+
+<section id="how">
+<h2>How it works: try it yourself</h2>
+<p>Press a button to see the same sewer on two different days.</p>
+<div class="btns" role="group" aria-label="Choose weather">
+<button id="bDry" aria-pressed="true">Dry day</button>
+<button id="bWet" aria-pressed="false">Heavy rain</button>
+</div>
+<div class="svgbox">
+<svg viewBox="0 0 700 300" role="img" aria-labelledby="dt dd">
+<title id="dt">Sewer diagram</title>
+<desc id="dd">Shows a street, a home, a sewer pipe, a treatment plant, and a river. In heavy rain the pipe overflows into the river.</desc>
+<rect width="700" height="300" fill="var(--tint)"/>
+<rect y="150" width="700" height="12" fill="#6b7b83"/>
+<rect x="40" y="80" width="90" height="70" fill="#8a6f5a"/><polygon points="30,80 85,45 140,80" fill="#5c4637"/>
+<text x="40" y="70">Your home</text>
+<rect x="0" y="200" width="700" height="26" rx="13" fill="#7b8a91"/>
+<text x="250" y="190">Combined sewer pipe</text>
+<rect id="fill" x="0" y="208" width="0" height="10" rx="5" fill="#8c6b3f"/>
+<rect x="560" y="170" width="90" height="70" fill="#4a616b"/><text x="552" y="262">Treatment plant</text>
+<rect x="0" y="262" width="520" height="38" fill="#2b8ca8"/><text x="10" y="287" style="fill:#fff">River or bay</text>
+<g id="rain" opacity="0"><g class="drop"><line x1="200" y1="40" x2="196" y2="60" stroke="#2b8ca8" stroke-width="3"/><line x1="300" y1="30" x2="296" y2="50" stroke="#2b8ca8" stroke-width="3"/><line x1="400" y1="45" x2="396" y2="65" stroke="#2b8ca8" stroke-width="3"/><line x1="480" y1="35" x2="476" y2="55" stroke="#2b8ca8" stroke-width="3"/><line x1="250" y1="90" x2="246" y2="110" stroke="#2b8ca8" stroke-width="3"/><line x1="350" y1="100" x2="346" y2="120" stroke="#2b8ca8" stroke-width="3"/></g></g>
+<g id="over" opacity="0"><path d="M300 226 V262" stroke="var(--warn)" stroke-width="10"/><text x="312" y="250" style="fill:var(--warn)">Overflow!</text></g>
+<path d="M130 140 L130 200" stroke="#7b8a91" stroke-width="6"/>
+<path d="M590 200 V180" stroke="#7b8a91" stroke-width="6"/>
+</svg>
+</div>
+<div class="card" id="cap" aria-live="polite"><b>Dry day:</b> Only a little wastewater flows in the pipe. The treatment plant cleans all of it before it goes into the water.</div>
+<p>Right now, the plant can only treat so much water at one time (NYC DEP, n.d.-a). That is why what you do during a storm matters.</p>
+</section>
+
+<section id="fix">
+<h2>The fix: let the ground drink the rain</h2>
+<p>NYC is building <b>green infrastructure</b>. These are plants, soil, and special surfaces that soak up rain before it reaches the sewer. Less water in the sewer means fewer overflows (NYC DEP, n.d.-a).</p>
+<div class="scroll"><table>
+<thead><tr><th>Type</th><th>What it is</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Rain garden</td><td>A planted dip with special soil. Street runoff flows in from the curb and soaks in. Some water may go past it into the catch basin in a heavy storm.</td><td>NYC DEP (n.d.-b)</td></tr>
+<tr><td>Bioswale</td><td>A planted strip that moves water from one place to another. It often ends in a rain garden.</td><td>NYC DEP (n.d.-b)</td></tr>
+<tr><td>Permeable pavement</td><td>Street or sidewalk material that lets water soak through.</td><td>NYC DEP (n.d.-b)</td></tr>
+<tr><td>Green roof / blue roof</td><td>A roof with plants, or a roof that holds water and lets it out slowly.</td><td>NYC DEP (n.d.-b)</td></tr>
+<tr><td>Rain barrel</td><td>A barrel connected to a roof gutter. You can use the stored water on plants.</td><td>NYC DEP (n.d.-b)</td></tr>
+</tbody></table></div>
+<figure class="ph"><img src="assets/images/rain-garden.webp" alt="Diagram of a curbside rain garden showing the curb cut, plants, soil, gravel bed, and overflow structure" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="slot"><b>Photo goes here</b><span>Save as assets/images/rain-garden.webp</span></div><figcaption>How a curbside rain garden works: water enters through the curb cut, soaks into plants and soil, and an overflow structure handles extra water. Image source: [add credit].</figcaption></figure>
+<div class="callout"><b>Fun fact about the design:</b> Rain gardens are built to drain in 48 hours or less. Mosquito larvae need at least 72 hours of standing water. If a rain garden stays soggy, call 311 (NYC DEP, n.d.-b).</div>
+</section>
+
+<section id="do">
+<h2>What you can do</h2>
+<p>Pick one. Any one helps.</p>
+
+<div class="card"><h3>1. Wait to use water during heavy rain</h3>
+<p>Laundry, dishes, long showers, and flushing all send water to the same pipe that is already full of rain. During a downpour, you can wait to do laundry, take a shorter shower, or delay the dishwasher (NYC DEP, n.d.-b). Waiting is voluntary, and the all-clear comes when the rain stops.</p>
+<p><b>Easy tool:</b> the free <b>Wait…</b> app sends a message when heavy rain is coming and another when it is okay to start again (NYC DEP, n.d.-b).</p></div>
+
+<figure class="ph"><img src="assets/images/wait-app.jpg" alt="A hand holding a phone that shows an attention alert" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="slot"><b>Photo goes here</b><span>Save as assets/images/wait-app.jpg</span></div><figcaption>A phone alert (illustration). The real Wait… app sends a message when heavy rain is coming. Image source: [add credit].</figcaption></figure>
+<div class="card"><h3>2. Keep rain gardens and bioswales clear of trash</h3>
+<p>Trash blocks the opening where water flows in, so less rain soaks into the ground. Pick up litter near the curb cuts. If you want to do more, join the Rain Garden Stewardship Program and help care for a nearby rain garden (NYC DEP, n.d.-b). The Green Infrastructure Map shows which rain gardens are eligible.</p></div>
+
+<figure class="ph"><img src="assets/images/volunteers.jpg" alt="Graphic showing leaves washing into a storm drain and a green, algae-covered waterway" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="slot"><b>Photo goes here</b><span>Save as assets/images/volunteers.jpg</span></div><figcaption>General graphic about how leaves in drains can affect waterways. It is not specific to NYC. Image source: [add credit].</figcaption></figure>
+<div class="card"><h3>3. Clear your street drain and report problems</h3>
+<p>Before a storm, clear leaves and debris from catch basin grates. If a basin is clogged or damaged, or a rain garden isn't draining, call <b>311</b> (NYC DEP, n.d.-a).</p></div>
+
+<div class="card"><h3>Extra steps for homeowners</h3>
+<ul>
+<li>Connect your downspouts to proper drains, or install a rain barrel (NYC DEP, n.d.-a).</li>
+<li>Keep or add green space around your home to reduce runoff (NYC DEP, n.d.-a).</li>
+<li>Seal cracks in foundation walls and consider flood barriers for low windows and doors (NYC DEP, n.d.-a).</li>
+<li>Ask a plumber if a backwater valve makes sense for your home (NYC DEP, n.d.-a).</li>
+<li>The city has given away thousands of free rain barrels. In 2023 the number passed 7,600 (NYC DEP, n.d.-b).</li>
+</ul></div>
+<p><b>Renters:</b> You can do steps 1 to 3 without owning anything. Ask your landlord about downspouts and basement flood protection.</p>
+</section>
+
+<section id="limits">
+<h2>What we don't know yet</h2>
+<p>Good science says what is still unclear. When rain gardens and bioswales were new, experts said it was too early to measure exactly how much they reduce overflows (Columbia Climate School, 2016). The city's goal of 1.67 billion gallons by 2030 is also only about 6% to 7% of the overflow today (Nemo, 2022). Green infrastructure is one tool, not the whole answer. The city also builds new, separate sewers to reduce street flooding and overflows (NYC DEP, n.d.-a).</p>
+<p>Your small actions add up, but they work best together with the city's projects. This is also why public support matters: stewardship of waterways is a shared job (City Limits, 2015).</p>
+</section>
+
+<section id="faq">
+<h2>Questions people ask</h2>
+<details><summary>Is waiting to use water required?</summary><p>No. It is voluntary (NYC DEP, n.d.-b).</p></details>
+<details><summary>Will waiting really change anything?</summary><p>Your home's water goes into the same pipe as rain. Less water from homes leaves more room for rain (NYC DEP, n.d.-b). One home is small, but many homes at once matter.</p></details>
+<details><summary>Do rain gardens attract mosquitoes?</summary><p>They are designed to drain in 48 hours or less, and mosquitoes need at least 72 hours of standing water (NYC DEP, n.d.-b).</p></details>
+<details><summary>What is the difference between a bioswale and a rain garden?</summary><p>A bioswale moves water from one area to another and often ends in a rain garden (NYC DEP, n.d.-b).</p></details>
+<details><summary>Who do I call about a problem?</summary><p>Call 311 for clogged catch basins or rain gardens that aren't draining (NYC DEP, n.d.-b; NYC DEP, n.d.-a).</p></details>
+</section>
+
+<section id="refs">
+<h2>References</h2>
+<p>Five main sources. The two NYC DEP entries each group several nyc.gov pages by topic, and each page title links to the page. "n.d." means no date was listed.</p>
+<ol class="refs">
+<li id="r-city">City Limits. (2015, July 24). <i>City's sewer overflows are your problem too</i>. <a href="https://citylimits.org/2015/07/24/citys-sewer-overflows-are-your-problem-too/">https://citylimits.org/2015/07/24/citys-sewer-overflows-are-your-problem-too/</a></li>
+<li id="r-col">Columbia Climate School. (2016, November 22). <i>New York lets a thousand bioswales bloom</i>. State of the Planet. <a href="https://news.climate.columbia.edu/2016/11/22/new-york-lets-a-thousand-bioswales-bloom/">https://news.climate.columbia.edu/2016/11/22/new-york-lets-a-thousand-bioswales-bloom/</a></li>
+<li id="r-nemo">Nemo, L. (2022, November). New York City tries minimizing overflow with green infrastructure. <i>Civil Engineering Magazine</i>. American Society of Civil Engineers. <a href="https://asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2022/11/new-york-city-tries-minimizing-overflow-with-green-infrastructure">https://asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2022/11/new-york-city-tries-minimizing-overflow-with-green-infrastructure</a></li>
+<li id="r-depa">New York City Department of Environmental Protection. (n.d.-a). CSOs and flooding: <a href="https://www.nyc.gov/site/dep/water/combined-sewer-overflows.page">Combined Sewer Overflows</a>; <a href="https://www.nyc.gov/assets/dep/downloads/pdf/water/nyc-waterways/citywide-ltcp/what-is-a-combined-sewer-overflow.pdf">What Is a Combined Sewer Overflow?</a> (<a href="https://www.nyc.gov/assets/dep/downloads/pdf/water/nyc-waterways/flushing-bay/what-is-a-combined-sewer-overflow.pdf">Flushing Bay version</a>); <a href="https://www.nyc.gov/site/dep/water/how-nyc-is-keeping-our-waterways-trash-free.page">How NYC Is Keeping Our Waterways Trash Free</a>; <a href="https://www.nyc.gov/site/dep/environment/flood-prevention.page">Flooding and Climate Change</a>; <a href="https://www.nyc.gov/assets/dep/downloads/pdf/climate-resiliency/flood-preparedness-flyer.pdf">Flood Preparedness Flyer</a>. <a href="https://www.nyc.gov/site/dep">https://www.nyc.gov/site/dep</a></li>
+<li id="r-depb">New York City Department of Environmental Protection. (n.d.-b). Green infrastructure and programs: <a href="https://www.nyc.gov/site/dep/water/rain-gardens.page">Rain Gardens</a>; <a href="https://www.nyc.gov/site/dep/whats-new/wait.page">Wait&hellip; App</a>; <a href="https://www.nyc.gov/assets/dep/downloads/pdf/environment/education/green-infrastructure-worksheet-concepts-and-vocabulary-guide.pdf">Green Infrastructure Concepts and Vocabulary Guide</a>; <a href="https://www.nyc.gov/site/dep/news/23-045/dep-distributes-more-7-600-free-rain-barrels-new-york-city-residents">DEP Distributes More Than 7,600 Free Rain Barrels</a>; <a href="https://www.nyc.gov/site/dep/news/201021/testimony-vincent-sapienza-commissioner-new-york-city-department-environmental-protection">Testimony of Commissioner Vincent Sapienza</a>. <a href="https://www.nyc.gov/site/dep">https://www.nyc.gov/site/dep</a></li>
+</ol>
+</section>
+</main>
+
+<section id="video" class="wrap">
+<h2>Watch: Mia's rainy night (2 minutes)</h2>
+<p>Most of us never think about where our sink water goes. This short film follows one family on one stormy night to show how a normal evening at home connects to the health of our waterways, and how small choices help.</p>
+<video id="vid" controls preload="metadata" poster="assets/images/video-poster.jpg">
+<source src="assets/video/story.mp4" type="video/mp4" onerror="document.getElementById('vn').classList.add('show')">
+Your browser can't play this video.
+</video>
+<div id="vn" class="card vnote"><b>Video goes here.</b> Save your finished video as <code>story.mp4</code> in the <code>assets/video</code> folder.</div>
+<details><summary>Read the story</summary>
+<p>It's a stormy night in Flushing, Queens. Mia's dad starts the laundry, and Mia rinses the dishes. Under the street, rainwater and household water flow into one pipe, which is how the sewer works in many NYC neighborhoods (NYC DEP, n.d.-a). The pipe fills up, and in heavy storms the extra water, mixed with untreated wastewater, can spill into local waterways. This is called a combined sewer overflow, and it helps prevent flooding upstream but can hurt water quality and recreation (NYC DEP, n.d.-a).</p>
+<p>Then Mia's phone buzzes with a message from the Wait… app. The family pauses the washer, turns off the tap, and plays cards instead (NYC DEP, n.d.-b). The next morning, the storm is gone. Outside their building, a rain garden has soaked up street water. Mia clears trash from its opening so water can keep flowing in (NYC DEP, n.d.-b). A neighbor clears a clogged drain and reports it to 311 (NYC DEP, n.d.-a). Soon, the whole block is helping.</p>
+<p><b>Why this story matters:</b> A normal night at home is part of a bigger system. When many households wait, the pipe has more room for rain.</p>
+<p><i>AI-generated video. Facts come from the references above.</i></p>
+</details>
+</section>
+
+<footer>
+<div class="wrap">
+<p>Made for ENSCI 100 1C, Queens College, as a Public Service Announcement. Created by [Your name(s)]. This is a student project and is not an official NYC DEP site. For official information, visit <a href="https://www.nyc.gov/dep">nyc.gov/dep</a>.</p>
+</div>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
