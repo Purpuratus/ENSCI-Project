@@ -52,3 +52,9 @@ video{width:100%;border-radius:10px;background:#000;display:block}
 .vnote{display:none}.vnote.show{display:block}
 footer{background:var(--storm);color:#cfe3ea;padding:2rem 1rem;margin-top:3rem;font-size:.9rem}
 footer a{color:#a8d6e4}
+
+sup.c{font-size:.72em;line-height:0;margin-left:2px;white-space:nowrap;font-family:var(--h)}
+sup.c a{text-decoration:none;font-weight:600;padding:0 1px}
+ol.refs li:target{background:var(--tint);border-radius:6px}
+.srcline{font-size:.85rem;color:var(--mute);font-family:var(--h);margin-top:1rem}
+.srcline a{text-decoration:none;font-weight:600;padding:0 2px}
